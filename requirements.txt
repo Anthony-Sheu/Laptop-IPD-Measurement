@@ -1,0 +1,2 @@
+# Face landmark detection (pulls in numpy and opencv-contrib-python for camera capture)
+mediapipe==1.3.0
